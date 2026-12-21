@@ -1,0 +1,18 @@
+{
+  "skills": [
+    {
+      "name": "plan-ship",
+      "version": "20cabc7e9439",
+      "files": [
+        "SKILL.md",
+        "references/agent-tools.md",
+        "references/audit.md",
+        "references/commits.md",
+        "references/findings.md",
+        "references/repo-config.md",
+        "references/tickets.md",
+        "references/worktree.md"
+      ]
+    }
+  ]
+}
