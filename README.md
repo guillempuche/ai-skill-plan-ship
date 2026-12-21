@@ -22,11 +22,7 @@ codex plugin add plan-ship@ai-skill-plan-ship
 ### Claude Code
 
 ```bash
-# Add marketplace (uses repo slug)
-/plugin marketplace add guillempuche/ai-skill-plan-ship
-
-# Install plugin (plugin name is topic-only)
-/plugin install plan-ship@guillempuche-ai-skill-plan-ship
+/plugin install plan-ship --marketplace guillempuche/ai-skill-plan-ship
 ```
 
 ### Gemini CLI
